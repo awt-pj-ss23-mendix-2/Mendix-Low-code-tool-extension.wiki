@@ -1,0 +1,1 @@
+Give a detailed explanation for the use case scenario , where and how the tool can be used 
